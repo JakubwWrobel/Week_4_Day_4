@@ -1,0 +1,38 @@
+[
+  { "action": "reset" },
+  { "action": "createDirectory", "path": "/miasta" },
+  { "action": "createDirectory", "path": "/osoby" },
+  { "action": "createDirectory", "path": "/towary" },
+
+  { "action": "createFile", "path": "/miasta/opalino", "content": "{\"chleb\": 45, \"woda\": 120, \"mlotek\": 6}" },
+  { "action": "createFile", "path": "/miasta/domatowo", "content": "{\"makaron\": 60, \"woda\": 150, \"lopata\": 8}" },
+  { "action": "createFile", "path": "/miasta/brudzewo", "content": "{\"ryz\": 55, \"woda\": 140, \"wiertarka\": 5}" },
+  { "action": "createFile", "path": "/miasta/darzlubie", "content": "{\"wolowina\": 25, \"woda\": 130, \"kilof\": 7}" },
+  { "action": "createFile", "path": "/miasta/celbowo", "content": "{\"kurczak\": 40, \"woda\": 125, \"mlotek\": 6}" },
+  { "action": "createFile", "path": "/miasta/mechowo", "content": "{\"ziemniak\": 100, \"kapusta\": 70, \"marchew\": 65, \"woda\": 165, \"lopata\": 9}" },
+  { "action": "createFile", "path": "/miasta/puck", "content": "{\"chleb\": 50, \"ryz\": 45, \"woda\": 175, \"wiertarka\": 7}" },
+  { "action": "createFile", "path": "/miasta/karlinkowo", "content": "{\"makaron\": 52, \"wolowina\": 22, \"ziemniak\": 95, \"woda\": 155, \"kilof\": 6}" },
+
+  { "action": "createFile", "path": "/osoby/natan_rams", "content": "[Domatowo](/miasta/domatowo)" },
+  { "action": "createFile", "path": "/osoby/iga_kapecka", "content": "[Opalino](/miasta/opalino)" },
+  { "action": "createFile", "path": "/osoby/marta_frantz", "content": "[Darzlubie](/miasta/darzlubie)" },
+  { "action": "createFile", "path": "/osoby/oskar_radtke", "content": "[Celbowo](/miasta/celbowo)" },
+  { "action": "createFile", "path": "/osoby/eliza_redmann", "content": "[Mechowo](/miasta/mechowo)" },
+  { "action": "createFile", "path": "/osoby/damian_kroll", "content": "[Puck](/miasta/puck)" },
+  { "action": "createFile", "path": "/osoby/lena_konkel", "content": "[Karlinkowo](/miasta/karlinkowo)" },
+  { "action": "createFile", "path": "/osoby/kisiel", "content": "[Brudzewo](/miasta/brudzewo)" },
+
+  { "action": "createFile", "path": "/towary/kurczak", "content": "[Darzlubie](/miasta/darzlubie)" },
+  { "action": "createFile", "path": "/towary/marchew", "content": "[Puck](/miasta/puck)" },
+  { "action": "createFile", "path": "/towary/wolowina", "content": "[Opalino](/miasta/opalino)" },
+  { "action": "createFile", "path": "/towary/makaron", "content": "[Opalino](/miasta/opalino)" },
+  { "action": "createFile", "path": "/towary/kapusta", "content": "[Celbowo](/miasta/celbowo)" },
+  { "action": "createFile", "path": "/towary/ryz", "content": "[Darzlubie](/miasta/darzlubie)\n[Karlinkowo](/miasta/karlinkowo)\n[Opalino](/miasta/opalino)" },
+  { "action": "createFile", "path": "/towary/ziemniak", "content": "[Darzlubie](/miasta/darzlubie)\n[Domatowo](/miasta/domatowo)" },
+  { "action": "createFile", "path": "/towary/kilof", "content": "[Puck](/miasta/puck)\n[Celbowo](/miasta/celbowo)\n[Mechowo](/miasta/mechowo)" },
+  { "action": "createFile", "path": "/towary/lopata", "content": "[Brudzewo](/miasta/brudzewo)\n[Puck](/miasta/puck)" },
+  { "action": "createFile", "path": "/towary/mlotek", "content": "[Karlinkowo](/miasta/karlinkowo)\n[Mechowo](/miasta/mechowo)" },
+  { "action": "createFile", "path": "/towary/wiertarka", "content": "[Karlinkowo](/miasta/karlinkowo)\n[Domatowo](/miasta/domatowo)" },
+  { "action": "createFile", "path": "/towary/chleb", "content": "[Domatowo](/miasta/domatowo)\n[Celbowo](/miasta/celbowo)\n[Brudzewo](/miasta/brudzewo)" },
+  { "action": "createFile", "path": "/towary/maka", "content": "[Brudzewo](/miasta/brudzewo)\n[Mechowo](/miasta/mechowo)" }
+]

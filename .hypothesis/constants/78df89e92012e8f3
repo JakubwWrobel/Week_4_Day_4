@@ -1,0 +1,4 @@
+# file: /Users/jakubwrobel/AI_DEVS4_ZADANIA/Week_4/Day_4/config/logger.py
+# hypothesis_version: 6.151.10
+
+['agent', 'agent.log', 'utf-8']

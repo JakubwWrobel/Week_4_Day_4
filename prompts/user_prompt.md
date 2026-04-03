@@ -1,0 +1,1 @@
+Start the mission. Find the partisan in the B3 blocks and evacuate them.

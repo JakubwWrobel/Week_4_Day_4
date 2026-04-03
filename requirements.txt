@@ -1,0 +1,8 @@
+requests
+openai
+pandas
+httpx
+python-dotenv
+pydantic-settings
+pydantic
+hypothesis

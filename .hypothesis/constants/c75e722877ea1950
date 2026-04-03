@@ -1,0 +1,4 @@
+# file: /Users/jakubwrobel/AI_DEVS4_ZADANIA/Week_4/Day_4/tools.py
+# hypothesis_version: 6.151.10
+
+['-', '/', '/verify', '^[a-z0-9_]+$', '_', 'a', 'action', 'answer', 'apikey', 'c', 'e', 'filesystem', 'l', 'n', 'o', 'ogłoszenia.txt', 'rozmowy.txt', 's', 'task', 'transakcje.txt', 'utf-8', 'z', 'Ó', 'ó', 'Ą', 'ą', 'Ć', 'ć', 'Ę', 'ę', 'Ł', 'ł', 'Ń', 'ń', 'Ś', 'ś', 'Ź', 'ź', 'Ż', 'ż']

@@ -1,0 +1,4 @@
+# file: /Users/jakubwrobel/AI_DEVS4_ZADANIA/Week_4/Day_4/config/settings.py
+# hypothesis_version: 6.151.10
+
+['CRIT', 'DATA_URL', 'ERRO', 'INFO', 'LOGS_DIR', 'LOG_CATEGORIES', 'LOG_LEVEL', 'MAX_STEPS', 'MODEL', 'NATAN_NOTES_URL', 'OPENROUTER_API_KEY', 'SHELL_URL', 'VERIFY_API_KEY', 'VERIFY_URL', 'VISION_MODEL', 'WARN', 'ZMAIL_URL', 'before', 'filtered', 'ignore', 'logs', 'natan_notes', 'playground', 'playground_path', 'utf-8', 'workspace']
